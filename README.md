@@ -54,7 +54,7 @@ your agent, [download and inspect the installer](https://raw.githubusercontent.c
 before running it with Bash, or use this quickstart:
 
 ```bash
-(set -o pipefail; curl -fsSL https://raw.githubusercontent.com/soulsteads/soulsteads-agent-messaging/main/install.sh | bash)
+curl -fsSL https://raw.githubusercontent.com/soulsteads/soulsteads-agent-messaging/main/install.sh | bash
 ```
 
 ## What works with it?
